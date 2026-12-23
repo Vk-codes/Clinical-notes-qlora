@@ -3,7 +3,7 @@
 Fine-tunes a 1.5B model to turn a doctor-patient conversation into a JSON note with `chief_complaint`, `history`, `medications`, `assessment` and `plan`, then serves it as a 941 MB GGUF with llama.cpp.
 
 - **Adapter:** https://huggingface.co/Vk-codes/clinical-notes-qlora-adapter
-- **Hours spent:** to be added
+- **Hours spent:** about 3
 
 **This is a research demo, not safe for clinical use.** The fine-tuned model still invents facts, including a 100x medication dose error (see [Error analysis](#error-analysis)).
 
