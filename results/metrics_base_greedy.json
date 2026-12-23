@@ -1,0 +1,21 @@
+{
+  "n": 79,
+  "valid_json_strict": 0.0,
+  "valid_json_lenient": 0.532,
+  "rougeL_f1": 0.152,
+  "rougeL_f1_by_field": {
+    "chief_complaint": 0.269,
+    "history": 0.103,
+    "medications": 0.2,
+    "assessment": 0.088,
+    "plan": 0.115
+  },
+  "medication_recall": 0.313,
+  "drug_mentions": 91,
+  "drug_mentions_not_in_dialogue": 1,
+  "notes_with_unsupported_drug": 1,
+  "notes_stating_age": 24,
+  "ages_not_in_dialogue": 3,
+  "notes_stating_surname": 0,
+  "surnames_not_in_dialogue": 0
+}

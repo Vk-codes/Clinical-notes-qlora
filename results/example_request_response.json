@@ -1,0 +1,54 @@
+{
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a clinical documentation assistant. Read the doctor-patient conversation and write a clinical note.\n\nReply with one JSON object and nothing else. It must have exactly these five string fields:\n- \"chief_complaint\": the main reason for the visit, in a few words\n- \"history\": history of present illness, plus relevant medical, surgical, family and social history and allergies\n- \"medications\": medications the patient takes or is prescribed, separated by \"; \"\n- \"assessment\": the doctor's diagnoses and clinical reasoning\n- \"plan\": treatment, tests, referrals, follow-up and patient instructions\n\nUse only facts stated in the conversation. If something is not mentioned, use an empty string."
+      },
+      {
+        "role": "user",
+        "content": "Conversation:\n[doctor] hi, what brings you in today?\n[patient] i've had this cough for about ten days now, and it's keeping me up at night.\n[doctor] any fever, or shortness of breath?\n[patient] no fever. i'm not short of breath, it's just annoying. a bit of yellow phlegm.\n[doctor] okay. any medical problems, any medicines you take?\n[patient] i have high blood pressure, i take lisinopril ten milligrams every day. and i'm allergic to penicillin.\n[doctor] do you smoke?\n[patient] no, never.\n[doctor] your lungs sound clear, and your oxygen is ninety eight percent. i think this is acute bronchitis, most likely viral, so antibiotics won't help.\n[patient] okay, that makes sense.\n[doctor] drink plenty of fluids, and you can use honey for the cough. lisinopril can sometimes cause a dry cough, but yours has phlegm, so keep taking it for now. if you're not better in two weeks, or you get a fever, come back and we'll do a chest x-ray.\n[patient] sounds good, thank you."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1024,
+    "repeat_penalty": 1.1,
+    "repeat_last_n": 8192
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"chief_complaint\": \"Cough.\", \"history\": \"Medical history: Patient reports he has hypertension which he takes lisinopril 10 mg daily. He denies smoking. Social history: Patient reports he does not smoke. Allergies: Patient reports he is allergic to penicillin.\", \"medications\": \"lisinopril 10 mg daily\", \"assessment\": \"Acute bronchitis, most likely viral.\", \"plan\": \"I discussed the nature of his symptoms with the patient today. I explained that antibiotics will not be helpful given his symptoms. We discussed that drinking plenty of fluids would be beneficial as well as using honey for the cough. The patient was advised to continue taking lisinopril for now. If his symptoms don't improve within 2 weeks or he develops a fever, he should return to clinic.\"}"
+        }
+      }
+    ],
+    "created": 1798005267,
+    "model": "outputs/notes-Q4_K_M.gguf",
+    "system_fingerprint": "b13642-b580dc116",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 177,
+      "prompt_tokens": 408,
+      "total_tokens": 585,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-DeeGLwMn4TatSYYJckylfeSGHXoByDXM",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 408,
+      "prompt_ms": 1673.589,
+      "prompt_per_token_ms": 4.101933823529412,
+      "prompt_per_second": 243.7874531919127,
+      "predicted_n": 177,
+      "predicted_ms": 5651.398,
+      "predicted_per_token_ms": 32.11021590909091,
+      "predicted_per_second": 31.142736717534316
+    }
+  }
+}

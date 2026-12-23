@@ -1,0 +1,7 @@
+data/raw/
+outputs/
+llama.cpp/
+*.gguf
+__pycache__/
+.venv/
+unsloth_compiled_cache/
